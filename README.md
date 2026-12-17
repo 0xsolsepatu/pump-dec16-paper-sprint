@@ -1,11 +1,11 @@
 # Pump.fun 6H Paper Sprint (Dec 16) — paper momentum bot
 
-[![make.fun competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/0xsolsepatu/pump-dec16-paper-sprint/rank.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/0xsolsepatu/pump-dec16-paper-sprint/reward.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![make.fun competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/0xsolsepatu/pump-dec16-paper-sprint/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/0xsolsepatu/pump-dec16-paper-sprint/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 
 A deterministic, paper-only trading bot for make.fun's
-[pumpfun-replay/v2](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[pumpfun-replay/v2](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 harness: 10 SOL of paper money, a 6-hour pump.fun bonding-curve replay,
 ranked by net PnL after every fee. No wallet, no key, no network, no real
 funds — the bot only answers the harness's batches with orders.
