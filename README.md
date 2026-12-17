@@ -20,12 +20,12 @@ the bot trades rarely and leaves quickly:
   1%-of-reserve order cap allows a meaningful position, and the curve is not
   about to complete), a clear ~6-minute uptrend (+25% to +300% over ~900
   slots), a shallow short pullback (−12% to +8% over ~140 slots),
-  buy-dominated flow (≥72% of ≥1.5 SOL in the last ~320 slots) from at
-  least 10 distinct buyers, and not already rolling over from its peak.
+  buy-dominated flow (≥80% of ≥1.5 SOL in the last ~320 slots) from at
+  least 15 distinct buyers, and not already rolling over from its peak.
 - **Sizing** — 92% of the harness order cap, at most 0.35 SOL per position,
   at most 5 open positions (the harness cap), long cooldown before
   re-entering a coin.
-- **Exits** — take-profit at +18%, stop-loss at −6%, a trailing stop that
+- **Exits** — take-profit at +18%, stop-loss at −3%, a trailing stop that
   arms at +9% and fires on a 6% give-back, an ~8-minute time stop, and a
   stale-coin exit. Exits are evaluated before entries every batch.
 - **Guardrail fallback** — the competition wants round trips of ≥0.01 SOL on

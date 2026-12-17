@@ -42,9 +42,9 @@ export const PARAMS = {
   momShortMin: -0.12, // short move: shallow dip to flat, not a collapse
   momShortMax: 0.08,
   flowSlots: 320, // buy/sell flow window
-  minBuyShare: 0.72, // share of flow volume that is buys
+  minBuyShare: 0.8, // share of flow volume that is buys
   minFlowSol: 1.5,
-  minBuyers: 10, // distinct buyers in the flow window
+  minBuyers: 15, // distinct buyers in the flow window
   maxRunup: 20.0, // price vs first seen price cap
   maxDrawdownFromPeak: 0.18, // not already rolling over
   // sizing
@@ -55,7 +55,7 @@ export const PARAMS = {
   sellSlippageBps: 900,
   // exits: take the move, cut the loser, do not overstay
   takeProfit: 0.18,
-  stopLoss: -0.06,
+  stopLoss: -0.03,
   trailArm: 0.09, // trailing stop arms once up 9%
   trailGiveBack: 0.06, // ...and fires on a 6% fall from the peak
   timeStopSlots: 1200, // ~8 minutes maximum hold
